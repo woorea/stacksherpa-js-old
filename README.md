@@ -22,3 +22,7 @@ The StackSherpa UI can be accessed by typing http://localhost:8080 in your brows
 The REST PROXY is listening on the same host and port (http://localhost:8080/api)
 
 Enjoy!
+
+## Links
+
+[![Hypercommit](https://img.shields.io/badge/Hypercommit-DB2475)](https://hypercommit.com/stacksherpa-js-old)
